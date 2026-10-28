@@ -21,9 +21,21 @@
       type="module"
       defer
     ></script>
+    <link
+      rel="stylesheet"
+      href="./flipdown.css"
+    />
+    <script src="./flipdown.js"></script>
   </head>
 
   <body>
+    <div class="flipdown-wrapper">
+      <p>COUNTDOWN TO THE 2027 DAYTONA 500</p>
+      <div
+        id="flipdown"
+        class="flipdown"
+      ></div>
+    </div>
     <h1>Weather We Race</h1>
 
     <p class="weather-attr">
@@ -199,5 +211,9 @@
         </div>
       </section>
     </main>
+    <script>
+      const daytona2027StartTime = 1803238200;
+      new FlipDown(daytona2027StartTime).start();
+    </script>
   </body>
 </html>

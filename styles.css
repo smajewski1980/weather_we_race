@@ -257,3 +257,26 @@ a {
 .check-back {
   margin-block-start: 1rem;
 }
+
+.flipdown-wrapper {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  z-index: 9999;
+
+  p {
+    color: #fff;
+    z-index: 9999;
+    font-weight: 700;
+    font-size: 3rem;
+    margin-block-end: 1.5rem;
+  }
+
+  &:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: hsl(0 0 0 / 0.85);
+  }
+}
