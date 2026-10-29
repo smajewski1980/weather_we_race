@@ -3,7 +3,7 @@ import Race from "./Race.js";
 
 const Race1 = new Race(
   "Daytona 500",
-  "Sunday February 15, 2026",
+  "Sunday February 21, 2027",
   "13:30:00 GMT-0500",
   t.Daytona,
 );

@@ -264,12 +264,21 @@ a {
   display: grid;
   place-content: center;
   z-index: 9999;
+  visibility: hidden;
+
+  @media (max-width: 600px) {
+    #flipdown {
+      scale: 0.9;
+      width: 100dvw;
+    }
+  }
 
   p {
-    color: #fff;
+    color: #000;
     z-index: 9999;
     font-weight: 700;
-    font-size: 3rem;
+    font-size: clamp(1.25rem, -0.25rem + 6.6667vw, 2.25rem);
+    text-align: center;
     margin-block-end: 1.5rem;
   }
 
@@ -277,6 +286,6 @@ a {
     content: "";
     position: absolute;
     inset: 0;
-    background-color: hsl(0 0 0 / 0.85);
+    background-color: hsl(from cornsilk h s l / 0.85);
   }
 }

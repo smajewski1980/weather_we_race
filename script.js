@@ -71,36 +71,30 @@ const truckWindGustSpan = document.getElementById("truck-wind-gst-span");
  * @param {Array} sched
  * @returns
  */
-function getNextRace(sched) {
+export function getNextRace(sched) {
   const futureRaces = [];
-  const pastRaces = [];
   const today = new Date();
-  // let isOffWeek = false;
+  const currentYear = today.getFullYear();
 
   sched.forEach((race) => {
-    // this will track the past races, for an off cup week, we will show
-    // the last race for another week with an overlay
     const raceDateTime = new Date(race.date + " " + race.time);
+
+    if (raceDateTime.getFullYear() !== currentYear) return;
+
     // want to show the current race weather until 8 hours after the race
     raceDateTime.setHours(raceDateTime.getHours() + 10);
 
-    if (raceDateTime > today) {
-      futureRaces.push(race);
-    } else {
-      pastRaces.push(race);
-    }
+    raceDateTime > today && futureRaces.push(race);
+
+    return;
   });
-  const nextRace = futureRaces[0];
-  const nextRaceDateTime = new Date(nextRace.date + " " + nextRace.time);
-  const nextRaceTimeInMs = nextRaceDateTime.getTime();
-  const nowInMs = today.getTime();
-  const oneWeekInMs = 6.048e8;
-  // if (nextRaceTimeInMs > nowInMs + oneWeekInMs) {
-  //   isOffWeek = true;
-  // }
-  // console.log(pastRaces[pastRaces.length - 1]);
-  // return isOffWeek ? pastRaces[pastRaces.length - 1] : futureRaces[0];
-  return futureRaces[0];
+
+  // if there are no more races left this year, return daytona for the countdown timer
+  if (!futureRaces.length || futureRaces[0].raceName === "Daytona 500") {
+    return cupSchedule[0];
+  } else {
+    return futureRaces[0];
+  }
 }
 
 /**
@@ -179,7 +173,9 @@ if (!cupRaceWeather.msg) {
 } else {
   cupWeatherH3.parentElement.innerHTML =
     "<p class='check-back' >Please check back for the weather.</p>";
-  cupOffWeekOverlay.style.display = "grid";
+  if (cupRaceInfo.raceName !== "Daytona 500") {
+    cupOffWeekOverlay.style.display = "grid";
+  }
 }
 
 // ------------------handle the oreilly race
