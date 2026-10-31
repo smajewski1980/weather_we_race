@@ -147,7 +147,7 @@ const Race24 = new Race(
 );
 const Race25 = new Race(
   "NASCAR Craftsman Truck Series Championship Race",
-  "Friday October 30, 2026",
+  "Friday November 6, 2026",
   "19:30:00 GMT-0500",
   t.Homestead,
 );
