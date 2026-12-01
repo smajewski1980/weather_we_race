@@ -33,6 +33,8 @@ class RaceTrack {
   }
 }
 // <------------------check the images
+// MAKE A NEW TRACK OBJ FOR BOWMAN GRAY STADIUM
+// MAKE A NEW TRACK OBJ FOR Canadian Tire Motorsport Park
 const tracks = {
   Atlanta: new RaceTrack(
     "1.54 mile",
