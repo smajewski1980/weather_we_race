@@ -33,7 +33,7 @@ class RaceTrack {
   }
 }
 
-//  ****FOR 2027****
+//  ****FOR 2027 (trucks)****
 // MAKE A NEW TRACK OBJ FOR BOWMAN GRAY STADIUM
 // MAKE A NEW TRACK OBJ FOR Canadian Tire Motorsport Park
 
