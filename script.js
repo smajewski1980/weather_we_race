@@ -91,7 +91,7 @@ export function getNextRace(sched) {
 
   // if there are no more races left this year, return daytona for the countdown timer
   if (!futureRaces.length || futureRaces[0].raceName === "Daytona 500") {
-    return cupSchedule[0];
+    return sched[0];
   } else {
     return futureRaces[0];
   }
