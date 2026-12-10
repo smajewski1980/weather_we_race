@@ -33,10 +33,6 @@ class RaceTrack {
   }
 }
 
-//  ****FOR 2027 (trucks)****
-// MAKE A NEW TRACK OBJ FOR BOWMAN GRAY STADIUM
-// MAKE A NEW TRACK OBJ FOR Canadian Tire Motorsport Park
-
 const tracks = {
   Atlanta: new RaceTrack(
     "1.54 mile",
@@ -52,6 +48,16 @@ const tracks = {
     "Echopark Speedway",
     ["33.3813", "-84.3160"],
   ),
+  BowmanGray: new RaceTrack(
+    ".25 mile",
+    "Winston-Salem, NC",
+    "./assets/bowman_gray_logo.webp",
+    "./assets/bowman_gray_top_view.webp",
+    "image path",
+    ["<span>Opened:</span><br>1949", "<span>Banking:</span><br>4deg"],
+    "Bowman Gray Stadium",
+    ["36.0826", "-80.2220"],
+  ),
   Bristol: new RaceTrack(
     ".533 mile",
     "Bristol, TN",
@@ -65,6 +71,16 @@ const tracks = {
     ],
     "Bristol Motor Speedway",
     ["36.5159", "-82.2571"],
+  ),
+  CanadianTireMP: new RaceTrack(
+    "2.459 mile",
+    "Ontario, Canada",
+    "./assets/canadian_tire_mp_logo.webp",
+    "./assets/canadian_tire_mp_top_view.webp",
+    "image path",
+    ["<span>Opened:</span><br>1961", "10 turn road course"],
+    "Canadian Tire Motorsports Park",
+    ["44.0491", "-78.6788"],
   ),
   Charlotte: new RaceTrack(
     "1.5 mile",
