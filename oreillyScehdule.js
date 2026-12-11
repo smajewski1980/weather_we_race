@@ -10,7 +10,7 @@ import Race from "./Race.js";
 const Race1 = new Race(
   "United Rentals 300",
   "Saturday February 20, 2027",
-  "17:00:00 GMT-0500",
+  "17:30:00 GMT-0500",
   t.Daytona,
 );
 const Race2 = new Race(
